@@ -1,0 +1,2 @@
+# Nutri-Class-Food-Classification-Using-Nutritional-Data
+Designed to classify food items based on nutritional attributes such as calories, proteins, carbohydrates, fats &amp; sugar. The project involves data preprocessing &amp; training multiple models including Logistic Regression, Random Forest, SVM &amp; XGBoost. Each model is evaluated using accuracy, precision, recall &amp; F1-score to identify the best performer.
